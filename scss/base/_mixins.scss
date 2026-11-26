@@ -1,29 +1,29 @@
-@mixin mediaLaptop () {
+@mixin mediaLaptop() {
 	@media (max-width: 1439px) {
-        @content;
-    }
+		@content;
+	}
 }
 
-@mixin mediaTablet () {
+@mixin mediaTablet() {
 	@media (max-width: 1023px) {
-        @content;
-    }
+		@content;
+	}
 }
 
-@mixin mediaMobile () {
+@mixin mediaMobile() {
 	@media (max-width: 767px) {
-        @content;
-    }
+		@content;
+	}
 }
 
-@mixin mediaMobileS () {
+@mixin mediaMobileS() {
 	@media (max-width: 475px) {
-        @content;
-    }
+		@content;
+	}
 }
 
-@mixin mediaMobileXS () {
+@mixin mediaMobileXS() {
 	@media (max-width: 374px) {
-        @content;
-    }
+		@content;
+	}
 }

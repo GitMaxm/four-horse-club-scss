@@ -16,7 +16,9 @@
 
 .container-right {
 	/* overflow-x: hidden; */
-	padding-left: calc((100% - var(--container-width)) / 2 + var(--container-padding));
+	padding-left: calc(
+		(100% - var(--container-width)) / 2 + var(--container-padding)
+	);
 
 	@media (max-width: 1229px) {
 		padding-left: var(--container-padding);
@@ -26,7 +28,9 @@
 
 .container-left {
 	/* overflow-x: hidden; */
-	padding-right: calc((100% - var(--container-width)) / 2 + var(--container-padding));
+	padding-right: calc(
+		(100% - var(--container-width)) / 2 + var(--container-padding)
+	);
 
 	@media (max-width: 1229px) {
 		padding-left: var(--container-padding);

@@ -1,155 +1,141 @@
 .tournament {
-    padding-bottom: 87px;
+	padding-bottom: 87px;
 }
 
 .tournament__info {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
 
-    padding-top: 83px;
-    padding-bottom: 33px;
+	padding-top: 83px;
+	padding-bottom: 33px;
 
-    @media (max-width: 1300px) {
-        padding-top: 28px;
-        padding-bottom: 33px;
-        gap: 35px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+	@media (max-width: 1300px) {
+		padding-top: 28px;
+		padding-bottom: 33px;
+		gap: 35px;
+		flex-wrap: wrap;
+		justify-content: center;
+	}
 
-    @media (max-width: 500px) {
-        gap: 24px;
-        padding-bottom: 53px;
-    }
+	@media (max-width: 500px) {
+		gap: 24px;
+		padding-bottom: 53px;
+	}
 }
 .tournament__info-title {
-    max-width: 764px;
+	max-width: 764px;
 
-    &--accent {
-        color: var(--accent);
-    }
+	&--accent {
+		color: var(--accent);
+	}
 
-    @media (max-width: 1300px) {
-        &--none {
-            display: none;
-        }
-
-        &--media {
-            display: block !important;
-        }
-    }
+	@media (max-width: 1300px) {
+		.tournament__info-lead {
+			display: none;
+		}
+	}
 }
 
 .tournament__event {
-    display: flex;
-    align-items: flex-start;
-    gap: 17px;
+	display: flex;
+	align-items: flex-start;
+	gap: 17px;
 
-    &-image {
-        margin-left: -30px;
+	&-image {
+		margin-left: -30px;
 
-        @media (max-width: 500px) {
-            margin: -20px;
-        }
-    }
+		@media (max-width: 500px) {
+			margin: -20px;
+		}
+	}
 
-    &-details {
-        margin-top: 29px;
-    }
+	&-details {
+		margin-top: 29px;
+	}
 
-    @media (max-width: 1300px) {
-        gap: 43px;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 17px;
-    }
+	@media (max-width: 1300px) {
+		gap: 43px;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 17px;
+	}
 
-    @media (max-width: 500px) {
-        gap: 17px;
-    }
+	@media (max-width: 500px) {
+		gap: 17px;
+	}
 }
 
 .tournament__event-title {
-    max-width: 704px;
+	max-width: 704px;
 }
 
 .tournament__event-table {
-    border-collapse: collapse;
-    width: 100%;
-    border: 3px solid transparent;
+	border-collapse: collapse;
+	width: 100%;
+	border: 3px solid transparent;
 
-    margin-top: 37px;
-    margin-bottom: 27px;
+	margin-top: 37px;
+	margin-bottom: 27px;
 
-    @media (max-width: 768px) {
-        display: none;
-    }
+	@media (max-width: 768px) {
+		margin-top: 42px;
+		margin-bottom: 39px;
+	}
 }
 
 .tournament__event-table td {
-    border: 2px solid #d0d0d0;
-    width: 0;
+	border: 2px solid #d0d0d0;
+	width: 0;
 }
 
 .column-left {
-    padding: 16px 0;
+	padding: 16px 0;
 }
 .column-right {
-    padding: 16px;
+	padding: 16px;
 }
 
 .tournament__contact-link {
-    color: #3057a2;
+	color: #3057a2;
 
-    @media (max-width: 500px) {
-        font-size: 18px;
-    }
+	@media (max-width: 500px) {
+		font-size: 18px;
+	}
 }
 
 .tournament__contact-link:hover {
-    opacity: 0.7;
+	opacity: 0.7;
 }
 
 @media (max-width: 768px) {
-    .tournament__event-columns {
-        display: flex !important;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 32px;
+	.tournament__event-table tr {
+		display: block;
+	}
 
-        margin-top: 42px;
-        margin-bottom: 39px;
-    }
+	.tournament__event-table td {
+		display: block;
+		border: none;
+		padding: 0;
+		width: 100%;
+	}
 
-    .tournament__event-columns__block {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-        width: 100%;
-
-        position: relative;
-    }
-
-    .tournament__event-columns__block--line::before {
-        content: "";
-        position: absolute;
-        width: 100%;
-        bottom: -16px;
-        height: 1px;
-        background: #d0d0d0;
-    }
+	.tournament__event-table tr:not(:last-child) {
+		border-bottom: 1px solid #d0d0d0;
+		padding-bottom: 16px;
+		margin-bottom: 16px;
+	}
 }
 
 .tournament__event-table__title {
-    opacity: 0.7;
+	opacity: 0.7;
 }
 
 .tournament__event-table__text {
-    font-weight: 600;
+	font-weight: 600;
 }
 
 .tournament__event-table__text s {
-    text-decoration-color: red;
-    padding-right: 9px;
+	text-decoration-color: red;
+	padding-right: 9px;
 }
