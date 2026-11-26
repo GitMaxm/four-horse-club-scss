@@ -28,4 +28,4 @@ npx cleancss -o css/main.min.css css/main.css
 
 ## Деплой
 
-GitHub Pages раздаёт корень ветки `main`. Сайт: <https://gitmaxm.github.io/four-horse-club-scss/>.
+GitHub Pages раздаёт корень ветки `main`.
