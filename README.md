@@ -4,7 +4,11 @@
 
 ## Стек
 
-HTML5, SCSS (dart-sass), Autoprefixer, Swiper 11.
+HTML5, SCSS (dart-sass), Autoprefixer.
+
+## Библиотеки
+
+Swiper 11
 
 ## Запуск
 
